@@ -282,7 +282,6 @@ body.is-mobile .mobile-toolbar-options-list {
   gap: 8px;
   box-shadow: var(--shadow-xs);
   justify-content: flex-start;
-  max-width: fit-content;
   border-radius: var(--clickable-icon-radius);
   padding: 0 8px;
   pointer-events: auto;
